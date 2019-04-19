@@ -1,1 +1,3 @@
-Welcome to the rapid-intent-builder wiki!
+Welcome to the Rapid Intent Builder wiki!
+
+See [[Docs]] for documentation
